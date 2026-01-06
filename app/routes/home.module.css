@@ -1,0 +1,229 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--color-neutral-1) 0%, var(--color-accent-2) 100%);
+}
+
+.header {
+  background: var(--color-neutral-1);
+  border-bottom: 1px solid var(--color-neutral-6);
+  padding: var(--space-4) var(--space-6);
+}
+
+.headerContent {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  color: var(--color-accent-9);
+}
+
+.logoText {
+  font: var(--font-heading);
+  color: var(--color-neutral-12);
+}
+
+.main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+.hero {
+  text-align: center;
+  padding: var(--space-9) 0;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroTitle {
+  font: var(--font-display);
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-4) 0;
+  letter-spacing: var(--font-letterspacing-0);
+}
+
+.heroSubtitle {
+  font: var(--font-subheading);
+  color: var(--color-neutral-11);
+  margin: 0 0 var(--space-6) 0;
+  line-height: var(--font-lineheight-3);
+}
+
+.ctaButton {
+  background: var(--color-primary-action);
+  color: white;
+  font-weight: 600;
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-3);
+  transition: all 0.2s var(--ease-out);
+  box-shadow: var(--shadow-2);
+}
+
+.ctaButton:hover {
+  background: var(--color-primary-action-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-3);
+}
+
+.methodology {
+  padding: var(--space-8) 0;
+}
+
+.sectionTitle {
+  font: var(--font-heading);
+  color: var(--color-neutral-12);
+  text-align: center;
+  margin: 0 0 var(--space-6) 0;
+}
+
+.methodGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.methodCard {
+  background: var(--color-neutral-1);
+  border: 1px solid var(--color-neutral-6);
+  border-radius: var(--radius-4);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-1);
+  transition: all 0.3s var(--ease-out);
+}
+
+.methodCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-3);
+  border-color: var(--color-accent-7);
+}
+
+.methodIcon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--color-accent-9), var(--color-accent-10));
+  border-radius: var(--radius-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: var(--space-4);
+}
+
+.methodIcon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.methodTitle {
+  font: var(--font-subheading);
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.methodDescription {
+  font: var(--font-body);
+  color: var(--color-neutral-11);
+  line-height: var(--font-lineheight-3);
+  margin: 0;
+}
+
+.features {
+  padding: var(--space-8) 0;
+  background: var(--color-neutral-1);
+  border-radius: var(--radius-4);
+  margin: var(--space-8) 0;
+}
+
+.featuresList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-5);
+  padding: var(--space-6);
+}
+
+.feature {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.featureCheck {
+  width: 24px;
+  height: 24px;
+  background: var(--color-success-9);
+  color: white;
+  border-radius: var(--radius-round);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.featureTitle {
+  font: var(--font-subheading);
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-1) 0;
+  font-size: var(--font-size-2);
+}
+
+.featureText {
+  font: var(--font-body);
+  color: var(--color-neutral-11);
+  margin: 0;
+}
+
+.cta {
+  text-align: center;
+  padding: var(--space-8) 0;
+}
+
+.ctaTitle {
+  font: var(--font-heading);
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.ctaText {
+  font: var(--font-subheading);
+  color: var(--color-neutral-11);
+  margin: 0 0 var(--space-6) 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer {
+  background: var(--color-neutral-2);
+  border-top: 1px solid var(--color-neutral-6);
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.footerText {
+  font: var(--font-caption);
+  color: var(--color-neutral-10);
+  margin: 0;
+}

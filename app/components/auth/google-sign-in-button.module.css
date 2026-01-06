@@ -1,0 +1,21 @@
+.googleButton {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: white;
+  border: 1px solid var(--color-neutral-6);
+  color: var(--color-neutral-11);
+  font-weight: 500;
+  padding: var(--space-2) var(--space-4);
+}
+
+.googleButton:hover {
+  background: var(--color-neutral-2);
+  border-color: var(--color-neutral-7);
+}
+
+.googleIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
